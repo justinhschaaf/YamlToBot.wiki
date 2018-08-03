@@ -18,9 +18,15 @@ Then, click the "Save changes" button at the bottom of the page.
 
 ### Step 3
 
-After you have saved your changes, under "Client Secret", click "Reveal Client Secret" to get your bot token. Keep this information to yourself, as you'll have to generate a new one if it gets into the wrong hands! We'll use this value for later in the config as the value for "token".
+After you have saved your changes, navigate to the "Bot" tab in the lefthand column. Click on the "Add Bot" button
 
-![Client Secret](https://i.imgur.com/s6EDPQ6.png)
+![Create a Bot](https://i.imgur.com/7rnFc4M.png)
+
+### Step 4
+
+After you have saved your changes, under "Token", click "Reveal Token" to get your bot token. Keep this information to yourself, as you'll have to generate a new one if it gets into the wrong hands! We'll use this value for later in the config as the value for "token".
+
+![Bot Token](https://i.imgur.com/tBCpTZM.png)
 
 ## Complete!
 
