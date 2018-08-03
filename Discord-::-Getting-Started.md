@@ -6,11 +6,15 @@ To get started with YamlToBot, you must first create a bot user and have its tok
 
 ### Step 1
 
-The first step to setting up YamlToBot is to run it for the first time. I'd recommend putting it in its own folder in a convenient location.
+The first step to setting up YamlToBot is to run it for the first time. I'd recommend putting it in its own folder in a convenient location. Then double click on the Jar file. A new folder called "YamlToBot" should have generated.
+
+![](https://i.imgur.com/Ezg8QH3.png)
 
 ### Step 2
 
 Navigate to the newly generated YamlToBot folder and open ```config.yml``` with your favorite text editor. We will be using [Notepad++](https://notepad-plus-plus.org/).
+
+![](https://i.imgur.com/C5pUqyX.png)
 
 ### Step 3
 
@@ -18,14 +22,26 @@ This is one of the most important steps for configuring YamlToBot. If you do not
 
 On the navigation bar, go to Settings and select "Preferences". Select "Language" in the lefthand column and under "Tab Settings", enable "Replace by Spaces". Then, click the "Close" button under that.
 
+![](https://i.imgur.com/oqeDxur.png)
+
 ### Step 4
 
 As the last line of the default config, you should notice that there is a string ```token: 123456789012345678```. You want to replace the value on the right side of the colon (```123456789012345678```) with your bot's token. Then save the file by hitting Ctrl+S on your keyboard.
 
+![](https://i.imgur.com/UccWTkJ.png)
+
 ### Step 5
 
-Now we are going to add your bot to your server. Go back to your bot in the [Discord Developer Portal](https://discordapp.com/developers/applications/) and get your bot's id. Now copy and paste the link ```https://discordapp.com/api/oauth2/authorize?client_id=123456789012345678&scope=bot&permissions=0``` into your web browser and replace ```123456789012345678``` with your bot's client id.
+Now we are going to add your bot to your server. Go back to your bot in the [Discord Developer Portal](https://discordapp.com/developers/applications/) and get your bot's id. 
+
+![](https://i.imgur.com/LjK7WEn.png)
+
+Now copy and paste the link ```https://discordapp.com/api/oauth2/authorize?client_id=123456789012345678&scope=bot&permissions=0``` into your web browser and replace ```123456789012345678``` with your bot's client id.
+
+![](https://i.imgur.com/SguYLSD.png)
 
 ### Step 6
 
 Finally, run YamlToBot. Test out your bot by trying a command such as ```::ping```, or maybe the ```::help``` command.
+
+![](https://i.imgur.com/0EYU5TF.png)
