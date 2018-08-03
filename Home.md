@@ -7,5 +7,5 @@ Here you can learn to configure and use YamlToBot.
 
 Each module of YamlToBot has a slightly different setup. So to begin, select your module
 
-- Discord <Coming Soon>
-- Twitch <Coming Soon>
+- [Discord](https://github.com/Jusanov/YamlToBot/wiki/Discord-::-Getting-Started)
+- Twitch (Wiki Coming Soon)
