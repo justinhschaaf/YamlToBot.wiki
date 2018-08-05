@@ -1,0 +1,51 @@
+## Creating a Bot User
+
+To get started with YamlToBot, you must first create a new Twitch account dedicated to your bot.
+
+### Step 1
+
+First, you must sign up for a new Twitch account. Go to the Twitch homepage and [create a new account](https://www.twitch.tv/signup) for your bot.
+
+### Step 2
+
+Go to the [Twitch Developer Dashboard](https://glass.twitch.tv/console/apps/create) and register a new app. 
+
+Give it a name, give it an OAuth Redirect URL of ```http://127.0.0.1:7090/oauth_authorize_twitch```, and set the category to Chat Bot. Then press the "Create" button.
+
+### Step 3
+
+You should have been taken back to the [Twitch Developer Applications Dashboard](https://glass.twitch.tv/console/apps). Press the "Manage" button by your new application.
+
+Create a new client secret by pressing the "New Secret" button near the bottom of the page. Write this down, along with your Client ID, in a secure location. Your client secret will not be shown again.
+
+### Step 4
+
+Go to [this url](http://twitchapps.com/tmi/) to get your bot client's OAuth token. Press the "Connect to Twitch button on the main page. After that, your token should be shown on the screen. Write this down along with your client secret and your client id.
+
+## Configuring YamlToBot
+
+### Step 1
+
+The first step to setting up YamlToBot is to run it for the first time. I'd recommend putting it in its own folder in a convenient location. Then double click on the Jar file. A new folder called "YamlToBot" should have generated.
+
+### Step 2
+
+Navigate to the newly generated YamlToBot folder and open config.yml with your favorite text editor. We will be using Notepad++.
+
+### Step 3
+
+This is one of the most important steps for configuring YamlToBot. If you do not do this step, YamlToBot might have errors reading your config file.
+
+On the navigation bar, go to Settings and select "Preferences". Select "Language" in the lefthand column and under "Tab Settings", enable "Replace by Spaces". Then, click the "Close" button under that.
+
+### Step 4
+
+As the last line of the default config, you should notice that there is a string ```token: 123456789012345678```, a string ```id: 876543210987654321```, and a string ```secret: 135798642135798642```. You want to replace the value on the right side of the colon (123456789012345678) with your bot's token for the ```token``` section. Do the same for the other two mentioned sections with the corresponding value. Then save the file by hitting Ctrl+S on your keyboard.
+
+### Step 5
+
+You should also notice a ```channels``` list. Replace ```Jusanov``` with your own Twitch channel.
+
+### Step 6
+
+Finally, run YamlToBot. Go to the your Twitch channel and test out your bot by trying a command such as ::ping, or maybe the ::help command.
