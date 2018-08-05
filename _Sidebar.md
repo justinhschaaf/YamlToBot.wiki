@@ -4,6 +4,8 @@
 
 [Home](https://github.com/Jusanov/YamlToBot/wiki)
 
+[Command Configuration Values](https://github.com/Jusanov/YamlToBot/wiki/Command-Configuration-Values)
+
 ### Discord
 
 [Getting Started](https://github.com/Jusanov/YamlToBot/wiki/Discord-::-Getting-Started)
