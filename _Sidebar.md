@@ -12,4 +12,4 @@
 
 ### Twitch
 
-Coming Soon!
+[Getting Started](https://github.com/Jusanov/YamlToBot/wiki/Twitch-::-Getting-Started)
