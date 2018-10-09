@@ -28,6 +28,8 @@ On the navigation bar, go to Settings and select "Preferences". Select "Language
 
 As the last line of the default config, you should notice that there is a string ```token: 123456789012345678```. You want to replace the value on the right side of the colon (```123456789012345678```) with your bot's token. Then save the file by hitting Ctrl+S on your keyboard.
 
+\*Note: As of version 2.0.0, the token can be stored in a separate configuration file if you are using a shared configuration as long as it is located in ```/discord/config.yml```
+
 ![](https://i.imgur.com/UccWTkJ.png)
 
 ### Step 5
