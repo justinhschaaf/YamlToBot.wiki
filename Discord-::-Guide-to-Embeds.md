@@ -12,9 +12,11 @@ Here are the currently supported configuration options for an embed.
 |-------------|---------|--------------------------------------------------------------------------------------------------|---------------|
 | title | String | The title of the embed that appears at the top. | "YamlToBot Embed" |
 | color | String | The color of the bar that appears on the left of the embed. Only hexadecimal colors are supported at the moment. | "283F50" |
+| image | String | The image placed within the embed. Should be a url. | null |
 | url | String | The URL that the embed should link to if clicked on. | null |
 | description | List | The text placed under the title of the embed. | "" |
-| fields | List | The fields that should be added to the embed. See [field options](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Guide-to-Embeds#field-options) for more information | null |
+| fields | Yaml List | The fields that should be added to the embed. See [field options](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Guide-to-Embeds#field-options) for more information | null |
+| author | Yaml Mapping | The properties of the author of the embed. See [author options](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Guide-to-Embeds#author-options) for more information | null |
 
 ### Field Options
 
@@ -25,4 +27,14 @@ These are the different configuration options for fields.
 | name | String | The header placed before the field. | null |
 | description | List | The text placed under the header in the field. | null |
 | inline | boolean | Whether or not the field should be inline. | false |
+
+### Author Options
+
+These are the different configuration options when defining the author of an embed.
+
+| Value Name  | Type  | Description | Default |
+|-------------|---------|--------------------------------------------------------------------------------------------------|---------------|
+| name | String | The author's name. Does not have to correlate with a Discord user's name. | null |
+| url | String | The author's webpage. The user will be redirected to this site when the author's name is clicked. | null |
+| avatar | String | The image that will appear as the author's avatar. Should be a url. | null |
 
