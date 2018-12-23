@@ -43,6 +43,8 @@ These are the different configuration options when defining the author of an emb
 
 Navigate to the location of your main config file and open it with your preferred text editor (I will be using [Notepad++](https://notepad-plus-plus.org/)).
 
+![](https://i.imgur.com/1dchB4s.png)
+
 ### Step 2
 
 Add a new command to the list of commands. Give it a `name` and `description`. If you are using a shared config, you might want to consider adding in a `message` as well in case the command is run on a platform that doesn't support embeds.
@@ -95,6 +97,8 @@ Set `enabled` to `"true"` and define the other elements with what you wish them 
 ### Step 5
 
 Run YamlToBot and make sure your embed works by running the `::embed` command in a server your bot has joined.
+
+![](https://i.imgur.com/odPMnWT.png)
 
 ### Config
 
@@ -196,6 +200,8 @@ Save the file and test your field by running the `::embed` command in a server w
 ### Step 4
 
 Add a new item to the list under `fields` to add a new field. Repeat Steps 2-4 for however many fields you want.
+
+![](https://i.imgur.com/A0bLeWS.png)
 
 ### Config
 
