@@ -94,7 +94,7 @@ Set `enabled` to `"true"` and define the other elements with what you wish them 
 
 ### Step 5
 
-Run YamlToBot and make sure your embed works by sending `::embed` in a server your bot has joined.
+Run YamlToBot and make sure your embed works by running the `::embed` command in a server your bot has joined.
 
 ### Config
 
@@ -130,6 +130,124 @@ commands:
       description: 
         - "This is an example of an embed using YamlToBot."
         - "Embed descriptions also support YAML sequences."
+name: "MyFirstBot"
+prefix: "::"
+```
+
+## Adding a Field
+
+Fields are paragraphs of text placed within the embed.
+
+### Step 1
+
+Add a `fields` element to your embed command. Add a new item to the list containing a `name`, `description`, and `inline` element.
+
+```yaml
+  -
+    name: "embed"
+    description: "Show an embed."
+    message: 
+      - "Go to Discord if you want to see the embed!"
+    embed:
+      enabled: "true"
+      title: "My First Embed"
+      color: "#5555dd"
+      description: 
+        - "This is an example of an embed using YamlToBot."
+        - "Embed descriptions also support YAML sequences."
+      fields:
+        -
+          name: ""
+          description:
+            - ""
+          inline: ""
+```
+
+### Step 2
+
+Set the inline element to `true` or `false`, depending on whether or not you want the fields to be able to line up with each other. Set the other values to what you want them to be.
+
+```yaml
+  -
+    name: "embed"
+    description: "Show an embed."
+    message: 
+      - "Go to Discord if you want to see the embed!"
+    embed:
+      enabled: "true"
+      title: "My First Embed"
+      color: "#5555dd"
+      description: 
+        - "This is an example of an embed using YamlToBot."
+        - "Embed descriptions also support YAML sequences."
+      fields:
+        -
+          name: "Field #1"
+          description:
+            - "This is an example of a field using YamlToBot."
+            - "Field descriptions also support multiple lines."
+          inline: "false"
+```
+
+### Step 3
+
+Save the file and test your field by running the `::embed` command in a server where your bot has joined.
+
+### Step 4
+
+Add a new item to the list under `fields` to add a new field. Repeat Steps 2-4 for however many fields you want.
+
+### Config
+
+```yaml
+activity: "YamlToBot"
+commands: 
+  - 
+    description: "Play Ping Pong!"
+    enabled: "true"
+    message: 
+      - "pong!"
+    name: "ping"
+  - 
+    builtin: "true"
+    description: "Shows a list of commands."
+    enabled: "true"
+    message: 
+      - "Commands:"
+      - "%cmd% | %desc%"
+    name: "help"
+    predefined-function: "%int%HelpCommand"
+  -
+    name: "embed"
+    description: "Show an embed."
+    message: 
+      - "Go to Discord if you want to see the embed!"
+    embed:
+      enabled: "true"
+      title: "My First Embed"
+      color: "#5555dd"
+      description: 
+        - "This is an example of an embed using YamlToBot."
+        - "Embed descriptions also support YAML sequences."
+      fields:
+        -
+          name: "Field #1"
+          description:
+            - "This is an example of a field using YamlToBot."
+            - "Field descriptions also support multiple lines."
+          inline: "false"
+        -
+          name: "Field #2"
+          description:
+            - "This is an example of an inline field."
+          inline: "true"
+        -
+          name: "Field #3"
+          description:
+            - "As you can see, the fields are placed"
+            - "next to eachother so that they can be"
+            - "**best friends**."
+          inline: "true"
 name: "MyFirstBot"
 prefix: "::"
 ```
