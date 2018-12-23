@@ -1,6 +1,6 @@
 ## Creating a Bot User
 
-To get started with YamlToBot, you must first create a bot user and have its token. If you have already done this, continue along. If you need to create one, you can follow [this guide](https://github.com/Jusanov/YamlToBot/wiki/Discord-::-Creating-a-Bot-User).
+To get started with YamlToBot, you must first create a bot user and have its token. If you have already done this, continue along. If you need to create one, you can follow [this guide](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Creating-a-Bot-User).
 
 ## Configuring YamlToBot
 
