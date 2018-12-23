@@ -35,6 +35,6 @@ These are the different configuration options when defining the author of an emb
 | Value Name  | Type  | Description | Default |
 |-------------|---------|--------------------------------------------------------------------------------------------------|---------------|
 | name | String | The author's name. Does not have to correlate with a Discord user's name. | null |
-| url | String | The author's webpage. The user will be redirected to this site when the author's name is clicked. | null |
+| url | String | The author's webpage. The user will be redirected to this site when the author's name is clicked. **If the author does not have a url defined, then they won't have an avatar either!** | null |
 | avatar | String | The image that will appear as the author's avatar. Should be a url. | null |
 
