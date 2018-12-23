@@ -46,4 +46,4 @@ Now copy and paste the link ```https://discordapp.com/api/oauth2/authorize?clien
 
 Finally, run YamlToBot. Test out your bot by trying a command such as ```::ping```, or maybe the ```::help``` command.
 
-![](https://i.imgur.com/0EYU5TF.png)
+![](https://i.imgur.com/feAF1qm.png)
