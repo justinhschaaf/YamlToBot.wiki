@@ -1,11 +1,7 @@
-![# YamlToBot](https://raw.githubusercontent.com/justinhschaaf/YamlToBot/master/core/src/main/resources/assets/logo.png)
+![# YamlToBot](https://content.yamltobot.com/common/logos/logo256.png)
 
 Welcome to the YamlToBot wiki!
-Here you can learn to configure and use YamlToBot.
+**The wiki located here is no longer being updated! See the links below to find the new wiki!**
 
-### Getting Started
-
-Each module of YamlToBot has a slightly different setup. So to begin, select your module
-
-- [Discord](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Getting-Started)
-- [Twitch](https://github.com/justinhschaaf/YamlToBot/wiki/Twitch-::-Getting-Started)
+- [New Wiki](https://yamltobot.com/wiki)
+- [Contribute to the new wiki](https://github.com/YamlToBot/content.yamltobot.com)
