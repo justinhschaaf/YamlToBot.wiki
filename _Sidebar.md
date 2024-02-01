@@ -6,7 +6,7 @@
 
 [Command Configuration Values](https://github.com/justinhschaaf/YamlToBot/wiki/Command-Configuration-Values)
 
-[Variables](wiki/general/Variables)
+[Variables](https://github.com/justinhschaaf/YamlToBot/wiki/Variables)
 
 ### Discord
 
