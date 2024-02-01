@@ -4,20 +4,20 @@
 
 ### General
 
-[Command Configuration Values](wiki/general/Command-Configuration-Values)
+[Command Configuration Values](https://github.com/justinhschaaf/YamlToBot/wiki/Command-Configuration-Values)
 
 [Variables](wiki/general/Variables)
 
 ### Discord
 
-[Getting Started](wiki/discord/Getting-Started)
+[Getting Started](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Getting-Started)
 
-[Creating a Bot User](wiki/discord/Creating-a-Bot-User)
+[Creating a Bot User](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Creating-a-Bot-User)
 
-[Guide to Embeds](wiki/discord/Guide-to-Embeds)
+[Guide to Embeds](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Guide-to-Embeds)
 
 ### Twitch
 
-[Getting Started](wiki/twitch/Getting-Started)
+[Getting Started](https://github.com/justinhschaaf/YamlToBot/wiki/Twitch-::-Getting-Started)
 
-[Creating a Bot User](wiki/twitch/Creating-a-Bot-User)
+[Creating a Bot User](https://github.com/justinhschaaf/YamlToBot/wiki/Twitch-::-Creating-a-Bot-User)
