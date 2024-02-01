@@ -8,13 +8,13 @@ To get started with YamlToBot, you must first create a bot user and have its tok
 
 The first step to setting up YamlToBot is to run it for the first time. I'd recommend putting it in its own folder in a convenient location. Then double click on the Jar file. A new folder called "YamlToBot" should have generated.
 
-![](https://i.imgur.com/Ezg8QH3.png)
+![](https://github.com/justinhschaaf/content.yamltobot.com/blob/master/wikicontent/--images/discord/Getting-Started-1.png?raw=true)
 
 ### Step 2
 
 Navigate to the newly generated YamlToBot folder and open ```config.yml``` with your favorite text editor. We will be using [Notepad++](https://notepad-plus-plus.org/).
 
-![](https://i.imgur.com/C5pUqyX.png)
+![](https://github.com/justinhschaaf/content.yamltobot.com/blob/master/wikicontent/--images/discord/Getting-Started-2.png)
 
 ### Step 3
 
@@ -22,7 +22,7 @@ This is one of the most important steps for configuring YamlToBot. If you do not
 
 On the navigation bar, go to Settings and select "Preferences". Select "Language" in the lefthand column and under "Tab Settings", enable "Replace by Spaces". Then, click the "Close" button under that.
 
-![](https://i.imgur.com/oqeDxur.png)
+![](https://github.com/justinhschaaf/content.yamltobot.com/blob/master/wikicontent/--images/discord/Getting-Started-3.png)
 
 ### Step 4
 
@@ -30,20 +30,20 @@ As the last line of the default config, you should notice that there is a string
 
 \*Note: As of version 2.0.0, the token can be stored in a separate configuration file if you are using a shared configuration as long as it is located in ```/discord/config.yml```
 
-![](https://i.imgur.com/UccWTkJ.png)
+![](https://github.com/justinhschaaf/content.yamltobot.com/blob/master/wikicontent/--images/discord/Getting-Started-4.png)
 
 ### Step 5
 
 Now we are going to add your bot to your server. Go back to your bot in the [Discord Developer Portal](https://discordapp.com/developers/applications/) and get your bot's id. 
 
-![](https://i.imgur.com/LjK7WEn.png)
+![](https://github.com/justinhschaaf/content.yamltobot.com/blob/master/wikicontent/--images/discord/Getting-Started-5.1.png)
 
 Now copy and paste the link ```https://discordapp.com/api/oauth2/authorize?client_id=123456789012345678&scope=bot&permissions=0``` into your web browser and replace ```123456789012345678``` with your bot's client id.
 
-![](https://i.imgur.com/SguYLSD.png)
+![](https://github.com/justinhschaaf/content.yamltobot.com/blob/master/wikicontent/--images/discord/Getting-Started-5.2.png)
 
 ### Step 6
 
 Finally, run YamlToBot. Test out your bot by trying a command such as ```::ping```, or maybe the ```::help``` command.
 
-![](https://i.imgur.com/feAF1qm.png)
+![](https://github.com/justinhschaaf/content.yamltobot.com/blob/master/wikicontent/--images/discord/Getting-Started-6.png)
