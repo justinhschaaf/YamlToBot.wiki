@@ -6,13 +6,13 @@ To get started with YamlToBot for Discord, you must first create a bot user. Let
 
 Navigate to the [Discord Developer Portal](https://discordapp.com/developers/applications/) and click on "Create an application"
 
-!["Create an application" button](https://i.imgur.com/nPOnLQo.png)
+!["Create an application" button](https://raw.githubusercontent.com/justinhschaaf/content.yamltobot.com/master/wikicontent/--images/discord/Creating-a-Bot-User-1.png)
 
 ### Step 2
 
 Give your application a name, description, and icon. All of these options can be changed later, however it is recommended to set at least the name now.
 
-![Application settings](https://i.imgur.com/ADMmZYZ.png)
+![Application settings](https://raw.githubusercontent.com/justinhschaaf/content.yamltobot.com/master/wikicontent/--images/discord/Creating-a-Bot-User-2.png)
 
 Then, click the "Save changes" button at the bottom of the page.
 
@@ -20,14 +20,14 @@ Then, click the "Save changes" button at the bottom of the page.
 
 After you have saved your changes, navigate to the "Bot" tab in the lefthand column. Click on the "Add Bot" button
 
-![Create a Bot](https://i.imgur.com/7rnFc4M.png)
+![Create a Bot](https://raw.githubusercontent.com/justinhschaaf/content.yamltobot.com/master/wikicontent/--images/discord/Creating-a-Bot-User-3.png)
 
 ### Step 4
 
 After you have saved your changes, under "Token", click "Reveal Token" to get your bot token. Keep this information to yourself, as you'll have to generate a new one if it gets into the wrong hands! We'll use this value for later in the config as the value for "token".
 
-![Bot Token](https://i.imgur.com/tBCpTZM.png)
+![Bot Token](https://raw.githubusercontent.com/justinhschaaf/content.yamltobot.com/master/wikicontent/--images/discord/Creating-a-Bot-User-4.png)
 
 ## Complete!
 
-Congratulations, you have successfully created a new bot user! If you are setting up YamlToBot for the first time, you can pick up where you left off on the "Discord :: Getting Started" page.
+Congratulations, you have successfully created a new bot user! If you are setting up YamlToBot for the first time, you can pick up where you left off on the [Discord :: Getting Started](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Getting-Started) page.
