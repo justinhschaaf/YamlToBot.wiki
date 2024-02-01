@@ -13,5 +13,5 @@ If you're still interested in what I've been up to all these years, [my website]
 
 Each module of YamlToBot has a slightly different setup. So to begin, select your module
 
-- [Discord](wiki/discord/Getting-Started)
-- [Twitch](wiki/twitch/Getting-Started)
+- [Discord](https://github.com/justinhschaaf/YamlToBot/wiki/Discord-::-Getting-Started)
+- [Twitch](https://github.com/justinhschaaf/YamlToBot/wiki/Twitch-::-Getting-Started)
